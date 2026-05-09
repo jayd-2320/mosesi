@@ -1,0 +1,275 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Contact - Agriculture</title>
+
+<style>
+  html {
+            scroll-behavior: smooth; 
+        }
+        body {
+            font-family: 'Segoe UI', Arial, sans-serif;
+            margin: 0;
+            background-color: #f9fbf9;
+        }
+        header {
+            background-color: #2d5a27;
+            color: white;
+            padding: 1rem 5%;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            position: sticky;
+            top: 0;
+            /* z-index: 1000; */
+        }
+        .logo { font-size: 1.5rem; font-weight: bold; color: #f1c40f; }
+
+nav a {
+    color: white;
+    text-decoration: none;
+    margin-left: 20px;
+}
+
+nav a:hover {
+    color: #f1c40f;
+}
+
+/* MAIN CONTAINER */
+.container {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 60px 5%;
+    gap: 40px;
+}
+
+/* FORM */
+.form-box {
+    background: #2d5a27;
+    padding: 40px;
+    border-radius: 15px;
+    width: 400px;
+    color: white;
+    animation: fadeIn 1s ease;
+}
+
+.form-box h2 {
+    margin-bottom: 10px;
+}
+
+.form-box p {
+    margin-bottom: 20px;
+}
+
+.form-box label {
+    display: block;
+    margin-top: 15px;
+    color: #f1c40f;
+}
+
+.form-box input,
+.form-box textarea {
+    width: 100%;
+    padding: 12px;
+    margin-top: 5px;
+    border-radius: 10px;
+    border: none;
+    background: #0f172a;
+    color: white;
+}
+
+.form-box textarea {
+    height: 100px;
+}
+
+.form-box button {
+    margin-top: 20px;
+    width: 100%;
+    padding: 15px;
+    border: none;
+    border-radius: 10px;
+    background: #f1c40f;
+    color: black;
+    font-weight: bold;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.form-box button:hover {
+    background: #429e29;
+    color: white;
+}
+
+/* CONTACT INFO */
+.contact-info {
+    background: white;
+    padding: 40px;
+    border-radius: 15px;
+    width: 300px;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+}
+
+.contact-info h3 {
+    color: #2d5a27;
+    margin-bottom: 20px;
+}
+
+/* CONTACT CARDS */
+.card {
+    padding: 15px;
+    margin: 15px 0;
+    border-radius: 10px;
+    font-size: 15px;
+    cursor: pointer;
+    transition: 0.3s ease;
+    transform: translateX(0);
+    opacity: 0;
+    animation: slideIn 0.8s forwards;
+}
+
+/* COLORS */
+.whatsapp {
+    background: #e8f5e9;
+    border-left: 5px solid #25D366;
+}
+
+.email {
+    background: #eef2ff;
+    border-left: 5px solid #3b82f6;
+}
+
+.instagram {
+    background: #fff0f5;
+    border-left: 5px solid #e1306c;
+}
+
+/* HOVER */
+.card:hover {
+    transform: translateX(10px) scale(1.05);
+    box-shadow: 0 8px 20px rgba(0,0,0,0.2);
+}
+
+/* ANIMATION DELAYS */
+.card:nth-child(2) { animation-delay: 0.2s; }
+.card:nth-child(3) { animation-delay: 0.4s; }
+.card:nth-child(4) { animation-delay: 0.6s; }
+
+/* KEYFRAMES */
+@keyframes slideIn {
+    from {
+        opacity: 0;
+        transform: translateX(50px);
+    }
+    to {
+        opacity: 1;
+        transform: translateX(0);
+    }
+}
+
+@keyframes fadeIn {
+    from {
+        opacity: 0;
+        transform: translateY(20px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+/* RESPONSIVE */
+@media (max-width: 800px) {
+    .container {
+        flex-direction: column;
+    }
+}
+
+/* FOOTER */
+footer {
+    background: #2d5a27;
+    color: white;
+    text-align: center;
+    padding: 10px;
+}
+</style>
+
+</head>
+
+<body>
+
+<header>
+    <div class="logo">🧺 AGRICULTURE</div>
+    <nav>
+        <a href="home.html">Home</a>
+        <a href="seeds.html">Seeds</a>
+        <a href="fertilizers.html">Fertilizers</a>
+        <a href="tools.html">Tools</a>
+        <a href="contact.html">Contact</a>
+        <a href="about.html">About</a>
+    </nav>
+</header>
+
+<div class="container">
+
+    <!-- FORM -->
+    <div class="form-box">
+        <h2>Professional Agriculture</h2>
+        <p>Have questions? Contact us today!</p>
+
+        <label>Full Name</label>
+        <input type="text" id="name" placeholder="Enter your name">
+
+        <label>Email</label>
+        <input type="email" id="email" placeholder="example@gmail.com">
+
+        <label>Message</label>
+        <textarea id="message" placeholder="Tell us how we can help..."></textarea>
+
+        <button type="button" onclick="sendWhatsApp()">SEND MESSAGE</button>
+    </div>
+
+    <!-- CONTACT INFO -->
+    <div class="contact-info">
+        <h3>Contact Us</h3>
+
+        <div class="card whatsapp" onclick="sendWhatsApp()">
+            📱 WhatsApp: 0793551398
+        </div>
+
+        <div class="card email">
+            📧 Email: dufitemariyaodile2011@gmail.com
+        </div>
+
+        <div class="card instagram">
+            📸 Instagram: dufitemariya odile
+        </div>
+    </div>
+
+</div>
+
+<footer>
+    <p>© 2026 My Website</p>
+</footer>
+
+<!-- JAVASCRIPT -->
+<script>
+function sendWhatsApp() {
+    let name = document.getElementById("name").value;
+    let email = document.getElementById("email").value;
+    let message = document.getElementById("message").value;
+
+    let phone = "250793551398";
+
+    let text = `Hello, my name is ${name}%0AEmail: ${email}%0AMessage: ${message}`;
+
+    let url = `https://wa.me/${phone}?text=${text}`;
+
+    window.open(url, '_blank');
+}
+</script>
+
+</body>
+</html>

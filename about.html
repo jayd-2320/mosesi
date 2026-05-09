@@ -1,0 +1,203 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Agriculture</title>
+
+<style>
+  html {
+            scroll-behavior: smooth; 
+        }
+        body {
+            font-family: 'Segoe UI', Arial, sans-serif;
+            margin: 0;
+            background-color: #f9fbf9;
+        }
+        header {
+            background-color: #2d5a27;
+            color: white;
+            padding: 1rem 5%;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            position: sticky;
+            top: 0;
+            z-index: 1000;
+        }
+        .logo { font-size: 1.5rem; font-weight: bold; color: #f1c40f; }
+
+nav a {
+    color: white;
+    text-decoration: none;
+    margin-left: 20px;
+    font-weight: 500;
+    transition: 0.3s;
+}
+
+nav a:hover {
+    color: #f1c40f;
+}
+
+/* HERO */
+.hero {
+    height: 400px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    position: relative;
+    background: url('fertilizer.jpg') no-repeat center/cover;
+    animation: zoomBg 30s infinite alternate;
+}
+
+@keyframes zoomBg {
+    from { background-size: 100%; }
+    to { background-size: 110%; }
+}
+
+.hero::before {
+    content: "";
+    position: absolute;
+    inset: 0;
+    background: rgba(0,0,0,0.6);
+}
+
+.hero-content {
+    position: relative;
+    color: white;
+    text-align: center;
+    animation: fadeInUp 1s ease;
+}
+
+.hero-content h1 {
+    font-size: 2.5rem;
+    background: rgba(0,0,0,0.5);
+    padding: 15px 25px;
+    border-radius: 8px;
+}
+
+/* ABOUT */
+.about {
+    padding: 60px 5%;
+}
+
+.about-box {
+    max-width: 800px;
+    margin: auto;
+    background: white;
+    padding: 30px;
+    border-radius: 10px;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+    animation: fadeInUp 1.2s ease;
+}
+
+/* VALUES */
+.values {
+    background: #e8f5e9;
+    padding: 50px 5%;
+    text-align: center;
+}
+
+.value-box {
+    display: inline-block;
+    width: 250px;
+    margin: 15px;
+    padding: 20px;
+    background: white;
+    border-radius: 10px;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+     animation: zoomIn 0.8s ease;
+    transition: transform 0.3s;
+}
+
+.value-box:hover {
+    transform: scale(1.08);
+}
+
+/* FOOTER */
+footer {
+    background: #2d5a27;
+    color: white;
+    text-align: center;
+    padding: 20px;
+}
+
+/* ANIMATIONS */
+@keyframes fadeInUp {
+    from {
+        opacity: 0;
+        transform: translateY(40px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+@keyframes zoomIn {
+    from {
+        opacity: 0;
+        transform: scale(0.8);
+    }
+    to {
+        opacity: 1;
+        transform: scale(1);
+    }
+}
+</style>
+</head>
+
+<body>
+
+<header>
+    <div class="logo">🧺AGRICULTURE</div>
+    <nav>
+        <a href="home.html">Home</a>
+        <a href="seeds.html">Seeds</a>
+        <a href="fertilizers.html">Fertilizers</a>
+        <a href="tools.html">Tools</a>
+        <a href="contact.html">Contact</a>
+        <a href="about.html">About</a>
+    </nav>
+</header>
+
+<div class="hero" style="background-image: url(OIP\ \(12\).webp);">
+    <div class="hero-content">
+        <h1>About Our Agriculture</h1>
+    </div>
+</div>
+
+<section class="about">
+    <div class="about-box">
+        <h2>Who We Are</h2>
+        <p>Welcome to <strong>AGRICULTURE</strong>, your trusted partner in farming solutions.</p>
+        <p>We provide seeds, fertilizers, and tools to help farmers succeed.</p>
+        <p>We believe agriculture is the future 🌱</p>
+    </div>
+</section>
+
+<section class="values">
+    <h2>Our Values</h2>
+
+    <div class="value-box">
+        <h3>🌱 Sustainability</h3>
+        <p>Eco-friendly farming methods.</p>
+    </div>
+
+    <div class="value-box">
+        <h3>🚜 Innovation</h3>
+        <p>Modern technologies.</p>
+    </div>
+
+    <div class="value-box">
+        <h3>🤝 Support</h3>
+        <p>Helping farmers grow.</p>
+    </div>
+</section>
+
+<footer>
+    <p>© 2026 AGRICULTURE</p>
+</footer>
+
+</body>
+</html>
